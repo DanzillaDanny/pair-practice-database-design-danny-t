@@ -1,0 +1,8 @@
+CREATE TABLE `ubereats`.`orders` (
+"  `orderId` INT NOT NULL,
+  `customerId` INT NULL,
+  `locationId` INT NULL,
+  `status` VARCHAR(50) NULL,
+  `createdAt` DATETIME NULL,
+  PRIMARY KEY (`orderId`)
+);"

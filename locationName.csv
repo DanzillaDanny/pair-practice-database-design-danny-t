@@ -1,0 +1,10 @@
+CREATE TABLE `ubereats`.`locationName` (
+"  `locationId` INT NOT NULL,
+  `itemId` INT NOT NULL,
+  `isAvailable` BOOLEAN NULL,
+  `priceOverride` DECIMAL NULL,
+  PRIMARY KEY (`locationId`, `itemId`),
+  FOREIGN KEY (`itemId`) REFERENCES menuItems(`itemId`),
+  FOREIGN KEY (`locationId`) REFERENCES location(`locationId`)
+);
+"
